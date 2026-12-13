@@ -1,10 +1,3 @@
-<p align="left">
-  <a href="https://sahilkumar-virid.vercel.app/">
-    <img src="https://raw.githubusercontent.com/Sahilkumar15-tech/Sahilkumar15-tech/main/assets/sk-badge.svg" width="44" height="44" align="middle" alt="SK" />
-  </a>
-  &nbsp;&nbsp;<b>Sahil Kumar</b>
-</p>
-
 <div align="center">
 
 # Hi 👋, I'm Sahil Kumar
@@ -16,15 +9,15 @@
 <br/>
 
 <a href="https://sahilkumar-virid.vercel.app/">
-  <img src="https://cdn.simpleicons.org/vercel/ffffff" width="40" height="40" alt="Portfolio" title="Portfolio" />
+  <img src="https://raw.githubusercontent.com/Sahilkumar15-tech/Sahilkumar15-tech/main/assets/sk-badge.svg" width="44" height="44" alt="Portfolio" title="My Portfolio" />
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/sahil-kumar9902315845/">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40" alt="LinkedIn" title="LinkedIn" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="44" height="44" alt="LinkedIn" title="LinkedIn" />
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="mailto:sahilkumar15012005@gmail.com">
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" height="40" alt="Email" title="Email" />
+  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="44" height="44" alt="Email" title="Email" />
 </a>
 
 </div>
