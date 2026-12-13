@@ -9,7 +9,7 @@
 <br/>
 
 <a href="https://sahilkumar-virid.vercel.app/">
-  <img src="[https://raw.githubusercontent.com/Sahilkumar15-tech/Sahilkumar15-tech/main/assets/sk-logo.svg]" width="56" height="56" alt="Portfolio" title="Portfolio" />
+  <img src="(https://raw.githubusercontent.com/Sahilkumar15-tech/Sahilkumar15-tech/main/assets/sk-logo.svg)" width="56" height="56" alt="Portfolio" title="Portfolio" />
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/sahil-kumar9902315845/">
