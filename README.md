@@ -11,6 +11,8 @@
 <a href="https://sahilkumar-virid.vercel.app/">
   <img src="https://raw.githubusercontent.com/Sahilkumar15-tech/Sahilkumar15-tech/main/assets/sk-badge.svg" width="44" height="44" alt="Portfolio" title="My Portfolio" />
 </a>
+
+
 &nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/sahil-kumar9902315845/">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="44" height="44" alt="LinkedIn" title="LinkedIn" />
@@ -42,7 +44,7 @@
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | What it does | Result |
 |---|---|---|
