@@ -124,10 +124,10 @@
 - 🏐 Volleyball team leader, 3rd State Mini Olympic Games (2024)
 
 ---
-
+  
 <div align="center">
 
-### 📫 Open to ML, Computer Vision and Software internships
+### 📫 Open to, AI/ML, Computer Vision and Software internships
 
 [Portfolio](https://sahilkumar-virid.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sahil-kumar9902315845/) · [Email](mailto:sahilkumar15012005@gmail.com)
 
