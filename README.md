@@ -45,7 +45,7 @@
 
 | Project | What it does | Result |
 |---|---|---|
-| [**Lazarus**](https://github.com/Sahilkumar15-tech/Lazarus) | AI agent that reads failed CI runs, diagnoses the root cause with Gemini and opens a fix PR only after checks pass | Agentathon 2026, Team FluxWave |
+| [**Agent-Lazarus**](https://github.com/Sahilkumar15-tech/Agent-Lazarus) | AI agent that reads failed CI runs, diagnoses the root cause with Gemini and opens a fix PR only after checks pass | Agentathon 2026, Team FluxWave |
 | [**EvalAI**](https://github.com/Sahilkumar15-tech/EvalAI) | Grades handwritten answer sheets with OCR and sentence embeddings | 1.56% CER, 0.79 marks MAE vs faculty |
 | [**GNN Fraud Explanations**](https://github.com/Sahilkumar15-tech/reliable-gnn-fraud-explanations) | Compares GNNExplainer and PGExplainer under BCE, weighted BCE and focal loss | GraphSAGE on Elliptic dataset |
 | [**Startup Ecosystem Analysis**](https://github.com/Sahilkumar15-tech/Startup-Ecosystem-Growth-Analysis) | Groups Indian states into policy zones from 3,000 funding records | 97.3% accuracy |
